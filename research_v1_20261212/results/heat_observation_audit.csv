@@ -1,0 +1,13 @@
+city,hot35,catalogue_dates,core_complete_dates,complete_fraction
+beijing,False,36,9,0.25
+beijing,True,10,4,0.4
+tianjin,False,42,10,0.23809523809523808
+tianjin,True,3,1,0.3333333333333333
+shanghai,False,34,6,0.17647058823529413
+shanghai,True,5,2,0.4
+nanjing,False,30,2,0.06666666666666667
+nanjing,True,5,2,0.4
+wuhan,False,29,1,0.034482758620689655
+wuhan,True,14,4,0.2857142857142857
+guangzhou,False,38,0,0.0
+guangzhou,True,2,0,0.0

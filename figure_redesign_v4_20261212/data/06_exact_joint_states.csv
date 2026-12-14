@@ -1,0 +1,25 @@
+﻿model,state,probability
+Even parity,000,0.25
+Even parity,001,0.0
+Even parity,010,0.0
+Even parity,011,0.25
+Even parity,100,0.0
+Even parity,101,0.25
+Even parity,110,0.25
+Even parity,111,0.0
+Independent,000,0.125
+Independent,001,0.125
+Independent,010,0.125
+Independent,011,0.125
+Independent,100,0.125
+Independent,101,0.125
+Independent,110,0.125
+Independent,111,0.125
+Odd parity,000,0.0
+Odd parity,001,0.25
+Odd parity,010,0.25
+Odd parity,011,0.0
+Odd parity,100,0.25
+Odd parity,101,0.0
+Odd parity,110,0.0
+Odd parity,111,0.25

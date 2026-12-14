@@ -1,0 +1,11 @@
+city,core_count,method,budget_count,train_catalogue_dates,test_catalogue_dates,test_coverage_lower,test_coverage_upper,selected_ids,interpretation
+beijingdense,20,static,5,28,10,0.0377494518889596,0.08570654438661182,"[0, 1, 7, 8, 11]","arbitrary missing states; lower/upper bounds, no estimated ground-truth success rate"
+beijingdense,20,independent_known_lower,5,28,10,0.0377494518889596,0.08570654438661182,"[0, 1, 8, 7, 11]","arbitrary missing states; lower/upper bounds, no estimated ground-truth success rate"
+beijingdense,20,independent_conditional_observed,5,28,10,0.0377494518889596,0.08570654438661182,"[0, 1, 7, 8, 11]","arbitrary missing states; lower/upper bounds, no estimated ground-truth success rate"
+beijingdense,20,joint_known_lower,5,28,10,0.0377494518889596,0.08570654438661182,"[0, 1, 8, 11, 7]","arbitrary missing states; lower/upper bounds, no estimated ground-truth success rate"
+beijingdense,20,joint_possible_upper,5,28,10,0.0377494518889596,0.08570654438661182,"[0, 1, 7, 8, 11]","arbitrary missing states; lower/upper bounds, no estimated ground-truth success rate"
+beijingdense,40,static,10,28,10,0.07495949780171433,0.1624476978439951,"[0, 1, 2, 5, 7, 8, 11, 12, 16, 4]","arbitrary missing states; lower/upper bounds, no estimated ground-truth success rate"
+beijingdense,40,independent_known_lower,10,28,10,0.07163757320303175,0.15519048365607022,"[0, 1, 8, 7, 11, 16, 12, 4, 6, 13]","arbitrary missing states; lower/upper bounds, no estimated ground-truth success rate"
+beijingdense,40,independent_conditional_observed,10,28,10,0.07495949780171433,0.1624476978439951,"[0, 1, 2, 7, 8, 11, 12, 5, 16, 4]","arbitrary missing states; lower/upper bounds, no estimated ground-truth success rate"
+beijingdense,40,joint_known_lower,10,28,10,0.07336934188802029,0.15951990536854152,"[0, 1, 8, 11, 7, 16, 12, 4, 13, 5]","arbitrary missing states; lower/upper bounds, no estimated ground-truth success rate"
+beijingdense,40,joint_possible_upper,10,28,10,0.07495949780171433,0.1624476978439951,"[0, 1, 2, 7, 8, 5, 11, 12, 16, 4]","arbitrary missing states; lower/upper bounds, no estimated ground-truth success rate"

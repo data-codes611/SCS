@@ -1,0 +1,251 @@
+objectid,venue_name,coordinate_difference_m
+1,The Baths,1.9137846290712184
+2,Chabad Lubavitch of Islington,1.8265791463399457
+3,St Luke's community centre,1.8148169327813506
+4,Glass Mill Leisure Centre,1.7736519230851295
+5,Hanwell Community Library,1.5253132943342163
+6,Enfield Town Library,1.8645557885036077
+7,The Mall Wood Green - Guest Lounge,1.7719300644768903
+8,Newington Green Meeting House,1.8419097247068386
+9,Forest Gate Library,1.8813014828829677
+10,Stratford Library,1.9142049784383974
+11,Manor Park Library,1.8519123529029164
+12,The O2,1.8635895329829697
+13,The Engine Room,1.7443551060000748
+14,Ascension Church Parish Coffee,1.7703615646086355
+15,Wellcome Collection,1.7769565889345833
+17,Woolwich Front Room,1.855826848626943
+18,Public cafe at The National Archives,1.554457484538514
+19,Horniman Museum,1.786239197782676
+20,National Army Museum,1.68814010545472
+21,Tooting Library,1.7548176887632974
+22,York Gardens Library,1.7081304150040124
+23,Wandsworth Town Library,1.6874545014340872
+24,Battersea Library,1.7271735355741735
+25,Eearlsfield Library,1.7059821565257085
+26,Northcote Library,1.7422506404211278
+27,Roehampton Library,1.633429690475314
+28,Southfields Library,1.6676591363859454
+29,Putney Library,1.6411521045926871
+30,Transit Community Support CIC,1.4762908638044456
+31,Whittington Park Lounge ,1.825464295530063
+32,OneStonegrove,1.6522962689302183
+33,Wimbledon Library,1.6934673174158983
+34,West Barnes Library,1.647536444979541
+35,Raynes Park Library,1.6543684919891377
+36,St John's Waterloo,1.7647496266606386
+37,Jacksons Lane,1.8026982329225452
+38,"St Bartholomew's Church, Sydenham",1.7941789575234546
+39,The RecordShop,1.7714454107083368
+40,Forest Hill Pools,1.7875854120887729
+41,Southwark Cathedral,1.7920697836291157
+42,Abbey Wood Library,1.9144200633145128
+43,Blackheath Library,1.772191708901488
+44,Coldharbour Library,1.8151820012303608
+45,Greenwich Centre Library,1.7951906796108295
+46,New Eltham Library,1.821093877977924
+47,Plumstead Centre Library,1.8884180733273148
+48,Thamesmere Library,1.9253381384273212
+49,Woolwich Library,1.8560724709531649
+50,Slade Centre Library,1.8670530010731272
+51,Eltham Library,1.8311782480369867
+53,Charlton House Library,1.7905691650190583
+54,West Greenwich Library,1.803818950087906
+55,the Green Man Hub,1.8114119208028252
+56,St Mary The Boltons,1.6612386535343038
+57,Jim's Community Cafe,1.805864050459183
+58,Leytonstone Library,1.8981162568779981
+59,Leyton Library,1.9290447500923622
+60,Walthamstow Library,1.882943325752994
+61,Cedars Youth & Community Centre,1.5905877293825852
+62,Blackfen Community Library,1.8552512496134992
+63,Hope Corner Community Centre,1.7770750849686348
+64,Mildmay Community Centre ,1.8446139571376017
+65,John Harvard Library,1.7831658584960597
+66,Canada Water Library,1.8241921425774903
+67,Southwark Heritage Centre & Walworth Library,1.764293066778334
+68,Blue Anchor Library,1.7995348794326453
+69,Peckham Library,1.7826660325370471
+70,Nunhead Library,1.7808634872932099
+71,Kingswood Library,1.7926967050043094
+72,Una Marson Library,1.7784113249602218
+73,Dulwich Leisure Centre,1.7852368659339932
+74,Barbican Library,1.8093678293183986
+75,Shoe Lane Library,1.7878328336470357
+76,Artizan Street Library & Community Centre,1.8213132043540643
+77,Grove Vale Library,1.785495810459344
+78,Clapton Library,1.8081500139686346
+79,Homerton Library,1.8949523846390586
+80,Stamford Hill Library,1.7876989065621867
+81,Dalston CLR James Library,1.8533946291396544
+82,Hackney Central Library,1.867825994911328
+83,Shoreditch Library,1.8402151682393781
+84,Refettorio Felix at St Cuthbert's,1.6440628399182053
+85,The London LGBTQ+ Community Centre,1.7832714045532185
+86,Wood Green library,1.7705324518375862
+87,Bromley United Reformed Church,1.7858135164961482
+88,Earls Court Community Hub,1.6377753409881972
+89,BYEP free open space,1.7385372314672425
+90,Durning Library,1.7502888903980802
+91,Brixton Tate Library,1.7822609071919764
+92,Streatham Library,1.792587151003989
+94,New Barnet Library,1.7990702017243727
+95,Swiss Cottage Library,1.7621831075877021
+96,Victoria Library Mini Hub,1.7080057392111407
+97,The Exchange at Ernest Harriss House,1.7060910668414375
+99,St Margaret's Church Uxbridge,1.457559478533546
+100,London Museum Docklands,1.8694739152698867
+101,Palmers Green Library,1.7497161650777386
+102,Edmonton Green Library,1.7358449117931347
+103,Ordnance Unity Centre library,1.8365388817830033
+105,Redmond Community Centre,1.7971958559199523
+106,CRATE Walthamstow,1.8779065858003952
+107,Pancras Square Library,1.7949278690492572
+108,Queens Crescent Library,1.7950972682539734
+109,Latchmere Leisure Centre,1.7146564847800876
+110,Balham Library,1.770618376300339
+111,Trimble Lounge,1.4767262980366456
+112,St Anne's Church,1.544251285489892
+113,Pimlico Library,1.7170300186757228
+114,Charing Cross Library,1.7569605996298165
+115,Westminster Reference Library,1.7543378892852046
+116,Mayfair library,1.7299419889590482
+117,Marylebone library,1.7469589434877182
+118,Maida Vale Library,1.7116235039846162
+119,St John's Wood Library,1.7473791602844166
+120,Queen's Park Library,1.6951932742370852
+121,Paddington Library,1.7008920908758947
+122,Church Street Library,1.7321186131213384
+123,The Woolwich Service Users Project,1.856102911956484
+124,Kensington Central Library,1.6672747079604546
+125,Chelsea Library,1.6789261776512898
+126,Brompton Library,1.6567461478877143
+127,St Michael's Wandsworth Common,1.7385748933441247
+128,North Kensington Library,1.677635085634428
+129,Kensal Library,1.6930859881031592
+130,Wandle Recreation Centre,1.6884207636833732
+131,Roehampton Sport and Fitness Centre,1.6327053992197915
+132,Landmark Arts Centre,1.494330703087029
+133,Battersea Park Library,1.7185258701062136
+134,"St John the Baptist, Holland Road",1.6474935244510789
+135,The St Pancras and Somers Town Living Centre,1.7887790862007331
+136,Somers Town Community Centre,1.788992332671248
+137,Venture Centre,1.6880163488126931
+138,Flashpoint Centre,1.674356192141807
+141,Plaistow Library,1.890904795517651
+142,Green Street Library,1.8755063045808376
+143,Beckton Library,1.882141555746041
+144,East Ham Library,1.8694076581880843
+145,North Woolwich Library,1.8653195008600028
+146,Custom House Library,1.887859186946525
+147,Canning Town Library,1.90713982965959
+150,East Sheen Library,1.591889543777967
+151,Castelnau Library,1.6020336377618103
+152,Richmond Library,1.5586106570362188
+153,Kew Library,1.5553509281313496
+154,Whitton Library,1.4747815175141692
+155,Twickenham Library,1.5179385302559476
+156,Ham Library ,1.534578570313432
+157,Teddington Library,1.4831980169904508
+158,Hampton Library,1.4774761676188055
+159,Hampton Hill Library ,1.4825887670349636
+163,Richmond Reference Library,1.5611707206315675
+181,Al-Manaar The Muslim Cultural Heritage Centre,1.6909876147668805
+195,Tate South Lambeth Library,1.745462185420068
+202,"Jazz Cafe , Broadwater Farm Community Centre",1.7490079007000887
+203,Building Centre,1.769602913317898
+204,London National Park City - Lobby,1.753753547467551
+205,Old Diorama Arts Centre,1.7719153524779698
+206,The Abbey Centre,1.733858220365091
+207,Emmanuel Church,1.7517769393159672
+208,Henry Dickens Community Centre,1.6590599039090939
+209,Museum of the Royal Pharmaceutical Society,1.8210419451830326
+210,The Photographers' Gallery,1.7529359752889373
+212,Cornerstone Church,1.9111298522192937
+213,Greenwich Carers Centre,1.7958936160427914
+214,IVO Tottenham Community  Hub,1.7431098821583857
+215,Hornsey Library,1.807972455456478
+216,Battersea Arts Centre,1.7300776535707962
+217,Greenwich Homeless Project - Day Centre,1.8258125887314103
+218,Finsbury Park Cafe,1.8060930777823083
+219,The Hornbeam Centre,1.9160776777662731
+220,Marcus Garvey Library,1.750982548522324
+221,Uxbridge Library,1.4525018797166733
+222,Ruislip Manor Library,1.4488561728104856
+223,Charville Library,1.3977754991282507
+224,South Ruislip Library,1.438511878742768
+225,Academy Sport,1.70242683830376
+226,Queen Mother Sports Centre,1.7155465401846608
+227,Marshall Street Leisure Centre,1.7523374545277486
+228,"Porchester Centre, Spa & Hall",1.7002399849267955
+229,Little Venice Sports Centre,1.7228111433514102
+230,Moberly Sports Centre,1.697056010670348
+231,Jubilee Community Leisure Centre,1.7030749279386905
+232,Church Street Community Leisure Centre,1.7317566455608129
+233,Artfix,1.8093258927667104
+234,Artfix,1.7859275844308995
+235,RCCT Community Hub,1.6245268430524844
+237,Golden Lane Community Centre,1.8090560672867575
+238,New Horizon Centre,1.798513732227047
+239,Sutton Mental Health Foundation,1.7460295801589083
+240,St John's Hyde Park,1.7211548998237078
+241,OSO The Theatre on Barnes Pond,1.602854548537597
+243,Oak Farm Library,1.4189363139462106
+244,Idea Store Chrisp Street,1.888475471048508
+245,Bethnal Green Library,1.869808120951512
+246,Cubitt Town Library,1.8519936110814113
+247,Idea Store Bow,1.9064943132513434
+248,Place of Welcome,1.7529217683909826
+249,Idea Store Watney Market,1.844467541546762
+250,British Library,1.7893655153830528
+251,Redbridge Drama Centre,1.8161543952250725
+252,Woodford Green Library & Gym,1.8212323642795363
+253,Fullwell Cross Library,1.846630685211325
+254,Redbridge Central Library,1.8473647954352768
+255,Idea Store Whitechapel,1.8524680558551438
+256,The Mill,1.8464817012628072
+257,Portsoken Community Centre,1.8217139963877482
+258,London Central Mosque,1.7471741851343388
+260,Holy Sepulchre Church,1.7940236023157752
+261,Peppys Community Hub,1.825277862047935
+263,Corbett Community Library,1.797329982685808
+264,Barbican Art Centre,1.8075739763896055
+265,The Salvation Army,1.7920331266580287
+266,The Red Lian Kitchen,1.6093245885182732
+267,All Hallows by the Tower,1.8085760152301118
+268,St Botolph without Bishopsgate Church,1.8180441351384145
+269,Unicorn Theatre,1.7983411348474148
+270,Feldy Centre,1.8970562788827818
+271,the Design Museum,1.658014072813588
+272,Sutton Central Library,1.7427612787520492
+273,Phoenix Leisure Centre,1.7570124162749672
+274,Westcroft Leisure Centre,1.7494437344358789
+275,David Weir Leisure Centre,1.7439973983727635
+276,Natural Kitchen,1.786624957271196
+277,Natural Kitchen,1.808061538784033
+278,Art Play London,1.8282220558087734
+283,Worcester Park Baptist Church Hub Cafe,1.6604705421707606
+284,Imperial War Museum,1.7559012256072888
+285,City Wall at Vine Street museum,1.8153788299089877
+286,The Well Coffee Lounge,1.7489932648051363
+287,Hounslow House Community Hub and Library,1.4696665453239797
+288,Feltham Community Hub and Library,1.4621538753630041
+289,Hanworth Air Park Leisure Centre and Library,1.477510166146707
+290,Streatham Ice Rink lobby,1.7988306252270734
+292,St James's Church,1.4823085988125444
+293,Library at Willesden Green,1.7167472607135432
+294,Wembley Library,1.6169255719378457
+295,St Georges Church,1.7902192014088183
+296,Salvation Army Centre (Harold Hill),1.7347532387824132
+297,The London Centre,1.8038804674013675
+298,Hainault Forest - 1856 Cafe and Visitor Centre,1.8895367175699926
+299,Seven Kings Library,1.8361402697681382
+300,Wanstead Library,1.861216353705179
+301,Hainault Library,1.8678119682597611
+302,Goodmayes library,1.8450385199130306
+303,Keith Axon Centre Library,1.826704923602987
+304,Gants Hill Library,1.8361637388338794
+305,Kidbrooke community hub,1.7886699787291214
+306,Willesden Sports Centre,1.7019849095881747
+307,St Giles’ Church Cripplegate,1.8060329825062051
+308,Guildhall Art Gallery & London's Roman Amphitheatre,1.8031286115862712

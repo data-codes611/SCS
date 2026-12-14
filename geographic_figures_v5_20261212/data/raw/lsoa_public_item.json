@@ -1,0 +1,122 @@
+{
+  "id": "8089b2a323c4449a903d0f99cd89f099",
+  "owner": "ONSGeography",
+  "ownerId": "c7c4a8b5501746ec8e43c0be300f0982",
+  "created": 1779184760000,
+  "modified": 1796805524000,
+  "guid": null,
+  "name": "2021_LSOA_Boundary",
+  "title": "2021 Lower-layer Super Output Area (Boundary)",
+  "type": "Feature Service",
+  "typeKeywords": [
+    "ArcGIS Server",
+    "Data",
+    "Feature Access",
+    "Feature Service",
+    "Metadata",
+    "Multilayer",
+    "Service",
+    "Hosted Service"
+  ],
+  "description": "<p><strong>Correspondance table reference:</strong> LSOA21</p><p><strong>Size: </strong>The combined size of the layer(s) in this feature service is approximately <strong>1.2 GB</strong></p><p><strong>Description: </strong>Lower-layer Super Output Area boundaries are a polygon representation of LSOAs. They were created and designed to improve the reporting of small area statistics.</p><p><strong>Which layer should I choose from the list of layers below? </strong>This dataset is available in four layers: <strong>BFE </strong>, <strong>BFC </strong>, <strong>BGC </strong>and <strong>BSC </strong>. Select the layer that best suits your intended use. For analytical work, use the full-resolution <strong>BFC </strong>or <strong>BFE </strong>layers. For mapping or visualisation, use the generalised <strong>BGC </strong>or <strong>BSC </strong>layers.</p><figure><table style='border-collapse:collapse; border:1px solid #000;'><tr><th style='background-color:#eeeeee; border:1px solid #000; padding:4px; text-align:left; width:80px;'>Layer</th><th style='background-color:#eeeeee; border:1px solid #000; padding:4px; text-align:left;'>Description</th></tr><tbody><tr><td style='border:1px solid #000; padding:4px;'><strong>BFE </strong></td><td style='border:1px solid #000; padding:4px;'>Full Extent – Full-resolution boundaries extend to the Extent of the Realm (Low Water Mark) and are the most detailed.</td></tr><tr><td style='border:1px solid #000; padding:4px;'><strong>BFC </strong></td><td style='border:1px solid #000; padding:4px;'>Full Clipped – Full-resolution boundaries clipped to the coastline (Mean High Water Mark).</td></tr><tr><td style='border:1px solid #000; padding:4px;'><strong>BGC </strong></td><td style='border:1px solid #000; padding:4px;'>Generalised Clipped – Generalised to 20 m and clipped to the coastline (Mean High Water Mark).</td></tr><tr><td style='border:1px solid #000; padding:4px;'><strong>BSC </strong></td><td style='border:1px solid #000; padding:4px;'>Super Generalised Clipped – Generalised to 200 m and clipped to the coastline (Mean High Water Mark).</td></tr></tbody></table></figure><p><strong>Change log: </strong></p><p>19/05/2026: Initial release</p>",
+  "tags": [
+    "2021",
+    "Boundary",
+    "Census",
+    "LSOA"
+  ],
+  "snippet": "2021 Lower-layer Super Output Area (Boundary), published on 19/05/2026",
+  "thumbnail": "thumbnail/ONS_Logo_Digital_Colour_English_RGB_scaled_v2.png",
+  "documentation": null,
+  "extent": [
+    [
+      -8.411711,
+      49.873673
+    ],
+    [
+      1.869586,
+      60.887
+    ]
+  ],
+  "categories": [
+    "/Categories/Statistical/Census 2021/Boundary"
+  ],
+  "spatialReference": "27700",
+  "accessInformation": "Office for National Statistics",
+  "classification": null,
+  "licenseInfo": "<p>This dataset is licenced under <a target='_blank' href='https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/' rel='nofollow ugc noopener noreferrer'>Open Government Licence 3.0</a></p>",
+  "culture": "",
+  "properties": {
+    "location": {
+      "type": "org",
+      "extent": [
+        [
+          -8.411710937499858,
+          49.87367299127468
+        ],
+        [
+          1.8695859375002524,
+          60.88699999999794
+        ]
+      ],
+      "spatialReference": {
+        "wkid": 4326
+      },
+      "geometries": [
+        {
+          "spatialReference": {
+            "wkid": 4326
+          },
+          "rings": [
+            [
+              [
+                -8.411710937499858,
+                49.87367299127468
+              ],
+              [
+                -8.411710937499858,
+                60.88699999999794
+              ],
+              [
+                1.8695859375002524,
+                60.88699999999794
+              ],
+              [
+                1.8695859375002524,
+                49.87367299127468
+              ],
+              [
+                -8.411710937499858,
+                49.87367299127468
+              ]
+            ]
+          ],
+          "type": "polygon"
+        }
+      ]
+    }
+  },
+  "advancedSettings": null,
+  "url": "https://services-eu1.arcgis.com/6BsumkdKnml1ntNV/arcgis/rest/services/2021_LSOA_Boundary/FeatureServer",
+  "proxyFilter": null,
+  "access": "public",
+  "size": 1234124800,
+  "subInfo": 0,
+  "appCategories": [],
+  "industries": [],
+  "languages": [],
+  "largeThumbnail": null,
+  "banner": null,
+  "screenshots": [],
+  "listed": false,
+  "commentsEnabled": false,
+  "numComments": 0,
+  "numRatings": 0,
+  "avgRating": 0,
+  "numViews": 0,
+  "scoreCompleteness": 98,
+  "groupDesignations": null,
+  "apiToken1ExpirationDate": -1,
+  "apiToken2ExpirationDate": -1,
+  "lastViewed": -1
+}

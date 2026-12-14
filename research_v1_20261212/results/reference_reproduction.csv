@@ -1,0 +1,5 @@
+metric,comparisons,max_abs_difference,passed
+MeanCA,189,1.1368683772161603e-13,True
+QCA,189,1.1368683772161603e-13,True
+AG,189,5.684341886080802e-14,True
+TAG,189,4.440892098500626e-16,True

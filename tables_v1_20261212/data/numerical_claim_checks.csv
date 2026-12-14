@@ -1,0 +1,94 @@
+﻿paragraph,measure,value,displayed
+P011,weekly definite venue-hours,11955.5,"11,955.50"
+P011,weekly uncertain venue-hours,3117.5,"3,117.50"
+P035,reachable coverage lower,77.01770193726207,77.02
+P035,reachable coverage upper,83.81100444724828,83.81
+P035,multi_source coverage lower,89.48871292691632,89.49
+P035,multi_source coverage upper,93.98162360525504,93.98
+P041,all_residents coverage lower,36.82095581208435,36.82
+P041,all_residents coverage upper,40.11664335425786,40.12
+P041,older65 coverage lower,31.552763408274558,31.55
+P041,older65 coverage upper,34.76980093028606,34.77
+P041,deprived20_areas coverage lower,44.805298408897634,44.81
+P041,deprived20_areas coverage upper,48.78428673574588,48.78
+P043,greedy gain k5,0.7644268857883922,0.76
+P043,greedy gain k10,1.241692681168189,1.24
+P043,greedy gain k20,2.053867684407036,2.05
+P044,static_population gain k20,1.4087779744386757,1.41
+P044,single_gain_topk gain k20,2.02365982891712,2.02
+P049,Age65 / Age65 / Lower Recipients_k,204.394,204.39
+P049,Age65 / Age65 / Lower Breadth_pct,17.73456032790811,17.73
+P049,Age65 / Age65 / Lower Mean_min,28.202368954078885,28.20
+P049,IMD20 / IMD20 / Lower Recipients_k,596.422,596.42
+P049,IMD20 / IMD20 / Lower Breadth_pct,35.703202633941935,35.70
+P049,IMD20 / IMD20 / Lower Mean_min,26.77898367263448,26.78
+P052A,Beijing Effective_parks,14.736666765779178,14.74
+P052A,Beijing Largest_catchment_pct,14.44624215856882,14.45
+P052A,Tianjin Effective_parks,8.36432683813827,8.36
+P052A,Tianjin Largest_catchment_pct,35.16421214214543,35.16
+P055,wuhan global_known,11.62790697674418,11.63
+P055,wuhan local_known,53.85209375156229,53.85
+P055,beijing global_known,28.26086956521739,28.26
+P055,beijing local_known,53.737574284737555,53.74
+P055,guangzhou local_known,17.31122604804558,17.31
+P060,Wednesday definite at 12,40.99030254494482,40.99
+P060,Wednesday definite at 16,37.80828023166733,37.81
+P060,Wednesday definite at 20,10.251105212164234,10.25
+P060,Wednesday closed within reach at 12,3.303803644210416,3.30
+P060,Wednesday closed within reach at 20,32.01447038439164,32.01
+P059A,all_residents distinct venues,59.0,59
+P059A,all_residents boroughs,26.0,26
+P059A,deprived20_areas distinct venues,49.0,49
+P059A,deprived20_areas boroughs,22.0,22
+P059A,older65 distinct venues,69.0,69
+P059A,older65 boroughs,29.0,29
+P059A,Haringey added venue-hours,120.0,120
+P059A,Greenwich added venue-hours,96.0,96
+P059A,Tower Hamlets added venue-hours,72.0,72
+P059A,deprived top-three allocation share,40.0,40.00
+Abstract,archived venues,250.0,250
+Abstract,"gap despite proximity, percent",16.18899555275171,16.19
+Abstract,added venue-hours,720.0,720
+Abstract,"static_population coverage increase, pp",1.4087779744386757,1.41
+Abstract,"single_gain_topk coverage increase, pp",2.02365982891712,2.02
+Abstract,"coverage_milp coverage increase, pp",2.053867684407036,2.05
+P073,archived venues,250.0,250
+P073,"gap despite proximity, percent",16.18899555275171,16.19
+P073,added venue-hours,720.0,720
+P073,"static_population coverage increase, pp",1.4087779744386757,1.41
+P073,"single_gain_topk coverage increase, pp",2.02365982891712,2.02
+P073,"coverage_milp coverage increase, pp",2.053867684407036,2.05
+P073,"gap despite multiple venues, percent",6.0183763947449505,6.02
+Abstract,neighbourhoods,4994.0,"4,994"
+P006,neighbourhoods,4994.0,"4,994"
+P074,neighbourhoods,4994.0,"4,994"
+P006,archived venues,250.0,250
+P050,"older65 relative increase in gain, percent",4.027480093144287,4.03
+P074,"older65 gain, all residents priority",1.1447447145197636,1.14
+P074,"older65 gain, target group priority",1.1908490800143685,1.19
+P050,"deprived20_areas relative increase in gain, percent",75.72264818099517,75.72
+P074,"deprived20_areas gain, all residents priority",1.2954606785346086,1.30
+P074,"deprived20_areas gain, target group priority",2.276417810464503,2.28
+P074,"all_residents policy, citywide gain",1.2301918362446862,1.23
+P074,"older65 policy, citywide gain",1.14565513474732,1.15
+P074,"deprived20_areas policy, citywide gain",1.0783935812509484,1.08
+P012,Eligible venue-hours coinciding with heat in Brent,5,5.00
+P012,Eligible venue-hours coinciding with heat in Barnet,50,50.00
+P038,Eligible venue-hours on 25 July,35.5,35.50
+P046,Largest daily MILP gain over Top-k in person-hours rounded to nearest ten,60252.213299999974,"60,250"
+P048,Changed neighbourhoods for age priority,471,471
+P048,Changed neighbourhoods for deprivation priority,828,828
+P048,Neighbourhoods with opposing changes,159,159
+P051,Mean minutes Age65 under all residents,31.79,31.79
+P051,Mean minutes IMD20 under all residents,24.07,24.07
+Abstract,archived schedule year,2025,2025
+Abstract,first year of hourly temperatures for selection,2024,2024
+Abstract,second year of hourly temperatures for selection,2025,2025
+Abstract,temperature threshold in degrees Celsius,28,28
+Abstract,weather replay year,2026,2026
+Abstract,hot hours in primary weather replay,126,126
+Abstract,catchment radius in kilometres,1,1
+Abstract,hot hours on 25 July 2026,2,two
+Abstract,coverage_milp additional person-hours on 25 July 2026 at k20,168099.04229999997,"168,099"
+Abstract,hot hours on 4 August 2026,2,equally long
+Abstract,coverage_milp additional person-hours on 4 August 2026 at k20,0.0,none

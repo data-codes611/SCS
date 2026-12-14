@@ -1,0 +1,9 @@
+{
+  "records": 250,
+  "numeric": 250,
+  "positive": 249,
+  "total_listed_max_seating": 21141.0,
+  "median_listed_seating": 35.0,
+  "max_listed_seating": 5000.0,
+  "units": "self-reported simultaneous seats; not visitors, actual capacity or demand"
+}

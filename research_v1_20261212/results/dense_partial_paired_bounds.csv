@@ -1,0 +1,9 @@
+city,core_count,joint,baseline,test_catalogue_dates,difference_lower,difference_upper,same_selected_set
+beijingdense,20,joint_known_lower,static,10,0.0,0.0,True
+beijingdense,20,joint_known_lower,independent_known_lower,10,0.0,0.0,True
+beijingdense,20,joint_known_lower,independent_conditional_observed,10,0.0,0.0,True
+beijingdense,20,joint_known_lower,joint_possible_upper,10,0.0,0.0,True
+beijingdense,40,joint_known_lower,static,10,-0.010841670768516292,0.005998362284156672,False
+beijingdense,40,joint_known_lower,independent_known_lower,10,-0.007779986987735596,0.011519314931131064,False
+beijingdense,40,joint_known_lower,independent_conditional_observed,10,-0.010841670768516292,0.005998362284156672,False
+beijingdense,40,joint_known_lower,joint_possible_upper,10,-0.010841670768516292,0.005998362284156672,False

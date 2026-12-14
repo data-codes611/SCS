@@ -1,0 +1,13 @@
+﻿group,category,fraction
+all_residents,Open,0.3682095581208435
+all_residents,Uncertain,0.03295687542173509
+all_residents,Closed,0.07417175080191063
+all_residents,Outside,0.5246618156555107
+older65,Open,0.3155276340827456
+older65,Uncertain,0.03217037522011501
+older65,Closed,0.07069719146623799
+older65,Outside,0.5816047992309015
+deprived20_areas,Open,0.4480529840889763
+deprived20_areas,Uncertain,0.039789883268482484
+deprived20_areas,Closed,0.07079167319926077
+deprived20_areas,Outside,0.44136545944328043

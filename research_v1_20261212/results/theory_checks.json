@@ -1,0 +1,37 @@
+[
+  {
+    "check": "pair_covariance_and_frechet",
+    "status": "passed",
+    "details": "1000 random joint distributions; no independence assumption"
+  },
+  {
+    "check": "matched_marginal_simulation",
+    "status": "passed",
+    "details": "100 replicates x 5 dependence levels x 4 source counts; illustrative, not empirical parks"
+  },
+  {
+    "check": "additive_expectation_invariance",
+    "status": "passed",
+    "details": "Column permutations preserve additive mean exactly"
+  },
+  {
+    "check": "submodularity_and_greedy",
+    "status": "passed",
+    "details": "Exhaustive subset checks on 60 random panels; exact enumeration optimum for budgets 1\u20133"
+  },
+  {
+    "check": "risk_objective_counterexample",
+    "status": "passed",
+    "details": "Worst-case coverage violates diminishing returns; no greedy approximation guarantee asserted"
+  },
+  {
+    "check": "pairwise_independence_is_insufficient",
+    "status": "passed",
+    "details": "Same marginals and every pairwise covariance; three-source coverage differs by 25 percentage points"
+  },
+  {
+    "check": "dependence_impact_envelope",
+    "status": "passed",
+    "details": "3000 joint distributions/subsets checked against the marginal Fr\u00e9chet envelope"
+  }
+]

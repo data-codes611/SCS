@@ -1,0 +1,78 @@
+﻿target,borough,venue_hours
+all_residents,Barnet,40
+all_residents,Brent,4
+all_residents,Bromley,32
+all_residents,Camden,18
+all_residents,Ealing,30
+all_residents,Enfield,10
+all_residents,Greenwich,42
+all_residents,Hackney,6
+all_residents,Hammersmith and Fulham,12
+all_residents,Haringey,28
+all_residents,Harrow,32
+all_residents,Havering,14
+all_residents,Hounslow,24
+all_residents,Islington,58
+all_residents,Kensington and Chelsea,8
+all_residents,Kingston upon Thames,52
+all_residents,Lambeth,52
+all_residents,Lewisham,62
+all_residents,Merton,32
+all_residents,Newham,22
+all_residents,Redbridge,14
+all_residents,Southwark,30
+all_residents,Sutton,14
+all_residents,Tower Hamlets,28
+all_residents,Waltham Forest,16
+all_residents,Wandsworth,40
+deprived20_areas,Barnet,10
+deprived20_areas,Brent,2
+deprived20_areas,Camden,36
+deprived20_areas,Ealing,30
+deprived20_areas,Enfield,42
+deprived20_areas,Greenwich,96
+deprived20_areas,Hackney,34
+deprived20_areas,Hammersmith and Fulham,12
+deprived20_areas,Haringey,120
+deprived20_areas,Havering,10
+deprived20_areas,Hounslow,34
+deprived20_areas,Islington,58
+deprived20_areas,Kensington and Chelsea,18
+deprived20_areas,Lambeth,2
+deprived20_areas,Lewisham,50
+deprived20_areas,Merton,4
+deprived20_areas,Newham,52
+deprived20_areas,Redbridge,6
+deprived20_areas,Southwark,10
+deprived20_areas,Tower Hamlets,72
+deprived20_areas,Waltham Forest,18
+deprived20_areas,Wandsworth,4
+older65,Barnet,40
+older65,Bexley,16
+older65,Brent,4
+older65,Bromley,32
+older65,Camden,18
+older65,Ealing,30
+older65,Enfield,12
+older65,Greenwich,28
+older65,Hackney,4
+older65,Hammersmith and Fulham,12
+older65,Haringey,24
+older65,Harrow,32
+older65,Havering,14
+older65,Hillingdon,28
+older65,Hounslow,2
+older65,Islington,58
+older65,Kensington and Chelsea,22
+older65,Kingston upon Thames,52
+older65,Lambeth,38
+older65,Lewisham,44
+older65,Merton,32
+older65,Newham,4
+older65,Redbridge,14
+older65,Richmond upon Thames,32
+older65,Southwark,30
+older65,Sutton,36
+older65,Tower Hamlets,4
+older65,Waltham Forest,18
+older65,Wandsworth,40

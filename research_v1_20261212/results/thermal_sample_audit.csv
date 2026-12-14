@@ -1,0 +1,7 @@
+city,catalogue_dates,extracted_dates,candidate_parks,core_parks,origins,population_estimate,observed_fraction_all,hot_catalogue_dates,complete_primary_dates,complete_train_dates,complete_validation_dates,complete_test_dates,complete_hot_dates
+beijing,46,46,40,20,1823,11116916.394451618,0.5048913043478261,10,13,6,4,3,4
+tianjin,45,45,40,20,1269,6437448.902504273,0.43222222222222223,3,11,8,2,1,1
+shanghai,39,39,40,20,1521,13683039.414498076,0.36538461538461536,5,8,3,4,1,2
+nanjing,35,35,40,20,1575,6084218.288848879,0.2557142857142857,5,4,3,1,0,2
+wuhan,43,43,40,20,2001,9097459.388090167,0.46511627906976744,14,5,4,1,0,4
+guangzhou,40,40,40,20,1587,13024672.662675738,0.14,2,0,0,0,0,0

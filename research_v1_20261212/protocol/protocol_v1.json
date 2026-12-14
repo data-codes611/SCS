@@ -1,0 +1,31 @@
+{
+  "created": "2026-12-12",
+  "status": "exploratory protocol frozen before new thermal outcome extraction; amendments must be logged",
+  "question": "Do observed joint fluctuations in park surface-cooling contrasts matter for redundant destination coverage and equal-budget portfolio decisions out of sample?",
+  "cities": [
+    {"id":"beijing","name":"Beijing","lon":116.397,"lat":39.908,"bbox":[116.20,39.75,116.60,40.07]},
+    {"id":"tianjin","name":"Tianjin","lon":117.20,"lat":39.12,"bbox":[117.03,38.99,117.37,39.25]},
+    {"id":"shanghai","name":"Shanghai","lon":121.47,"lat":31.23,"bbox":[121.30,31.08,121.66,31.38]},
+    {"id":"nanjing","name":"Nanjing","lon":118.79,"lat":32.06,"bbox":[118.62,31.90,118.98,32.22]},
+    {"id":"wuhan","name":"Wuhan","lon":114.30,"lat":30.59,"bbox":[114.12,30.40,114.50,30.78]},
+    {"id":"guangzhou","name":"Guangzhou","lon":113.27,"lat":23.13,"bbox":[113.10,22.98,113.45,23.30]}
+  ],
+  "years":[2022,2023,2024,2025,2026],
+  "months":[6,7,8],
+  "platforms":["landsat-8","landsat-9"],
+  "scene_cloud_max":80,
+  "parks":{"minimum_area_ha":5,"maximum_area_ha":500,"maximum_count_per_city":40,"selection":"largest area first, geometry only; exclude access=private/no and fee=yes; audit duplicates"},
+  "thermal":{"reference_distances_m":[300,500,700],"primary_reference_m":500,"minimum_valid_fraction":0.8,"minimum_valid_pixels":9,"qa_pixel_excluded_bits":[0,1,2,3,4,5],"water_bit":7,"maximum_st_qa_kelvin":3.0,"qa_sensitivity_kelvin":[2.0,4.0],"cloud_distance_sensitivity_km":1.0,"exclude_other_parks_and_water_from_reference":true},
+  "diagnostic_thresholds_c":[0,0.5,1,2],
+  "primary_threshold_c":1,
+  "quantiles":[0.1,0.25,0.5],
+  "budgets_fraction":[0.1,0.25,0.5],
+  "primary_budget_fraction":0.25,
+  "split":{"development":[2022,2023,2024],"validation":[2025],"test":[2026],"additional":"leave-one-year-out and forward-year replay, separately labelled exploratory"},
+  "baselines":["static spatial coverage / marginal mean utility","independence model preserving park marginals","joint-date scenario greedy"],
+  "seeds":[20261212,20261213,20261214],
+  "replicates":{"permutation":999,"bootstrap":2000,"simulation":100},
+  "metrics":["conditional simultaneous low-contrast frequency","independence availability calibration error","held-out expected best accessible surface-cooling contrast","held-out binary destination coverage","held-out lower-tail service"],
+  "prohibited_claims":["causal cooling gains from unobserved investment","actual visits or mortality benefits","physiological heat safety from LST","guaranteed joint failure probabilities for all heatwaves","new general submodular theorem","population-weighted equity without population data"],
+  "data_budget":{"target_disk_gb":2,"design":"remote window reads, zonal sufficient statistics and provenance; do not download national imagery"}
+}

@@ -1,0 +1,11 @@
+{
+  "lsoa": 4994,
+  "population": 9122909,
+  "population65": 1152518,
+  "imd_matched": 4994,
+  "centroid_matched": 4994,
+  "centroid_vintage": "2021 Census population-weighted; ONS public layer released2026-05-19",
+  "population_release": "2026-12-01; estimates mid2025",
+  "all_london_boroughs": 33,
+  "no_causal_or_usage_inference": true
+}

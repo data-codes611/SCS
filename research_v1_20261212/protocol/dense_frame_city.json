@@ -1,0 +1,12 @@
+{
+  "id": "beijingdense",
+  "name": "Beijing geometry diagnostic",
+  "lon": 116.397,
+  "lat": 39.908,
+  "bbox": [
+    116.2,
+    39.75,
+    116.6,
+    40.07
+  ]
+}

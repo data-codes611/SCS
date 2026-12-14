@@ -1,0 +1,4 @@
+parks,budget,iid_dates,delta,uniform_hoeffding_epsilon,informative
+72,18,14,0.05,1.224040608930696,False
+40,10,40,0.05,0.5505323588010705,True
+40,10,100,0.05,0.34818723588728556,True

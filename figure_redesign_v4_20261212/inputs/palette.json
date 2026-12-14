@@ -1,0 +1,16 @@
+{
+  "sampled_swatch_colors": [
+    "#de3c3c",
+    "#ea6f32",
+    "#e19934",
+    "#e4b63b",
+    "#e3cf40",
+    "#7678c1",
+    "#5eb5cf",
+    "#61c8ba",
+    "#79c973",
+    "#b2cd32"
+  ],
+  "method": "Median21by21patch at circle centres; printedHEXlabels do not match all swatches",
+  "source": "palette_reference.png"
+}
